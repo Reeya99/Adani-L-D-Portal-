@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+*.log
+.DS_Store
+
+# Non-frontend reference assets
+figma_ui_ss/
+*.pdf
+rolebased.md

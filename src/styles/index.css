@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --color-canvas: #F5F3EF;
+  --color-surface: #FFFFFF;
+  --color-ink: #17172B;
+  --color-ink-secondary: #4A4D5E;
+  --color-ink-muted: #76798C;
+  --color-border-warm: #E8E4DC;
+  --color-adani-blue: #0077B6;
+  --color-adani-purple: #643B94;
+  --color-adani-magenta: #B8225D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F5F3EF;
+    color: #17172B;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    background-color: #F5F3EF;
+    color: #17172B;
+    overflow-x: hidden;
+  }
+}
+
+.adani-gradient {
+  background: linear-gradient(135deg, #0077B6 0%, #5F3C94 52%, #BC205B 100%);
+}
+
+.adani-gradient-horizontal {
+  background: linear-gradient(90deg, #0077B6 0%, #5F3C94 52%, #BC205B 100%);
+}
+
+.adani-gradient-text {
+  background: linear-gradient(90deg, #0077B6 0%, #5F3C94 52%, #BC205B 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom thin warm scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6D1C7;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B9B2A5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
